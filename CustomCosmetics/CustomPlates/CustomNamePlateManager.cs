@@ -30,7 +30,6 @@ public static class CustomNamePlateManager
         plate.name = config.Name;
         plate.ProductId = pid;
         plate.displayOrder = 0;
-        plate.Free = true;
         plate.ChipOffset = new Vector2(0f, 0.2f);
         AuthorCache[plate.name] = config.Author ?? "Unknown";
         PackageCache[plate.name] = config.Package ?? "Misc.";
